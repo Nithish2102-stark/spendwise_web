@@ -35,7 +35,7 @@ const appFeatures = [
 ]
 
 const installSteps = [
-  'Download the APK from the official SpendWise release page.',
+  'Download the APK using the button above.',
   'Open the downloaded file on your Android device.',
   'If Android asks, allow installation from the source you used.',
   'Install the app and open SpendWise to get started.',
@@ -49,7 +49,7 @@ export default function DownloadPage() {
     <main className="page-main" ref={pageRef}>
       <Seo
         title="Download SpendWise for Android"
-        description="Get ready for a simpler way to manage your money. SpendWise for Android is coming soon."
+        description="Download SpendWise for Android and manage your money with thoughtful tools for everyday finances."
       />
       <section className="page-hero">
         <div className="page-hero-copy" data-reveal>
@@ -59,15 +59,9 @@ export default function DownloadPage() {
             Experience a simpler way to manage your money with SpendWise.
             Thoughtful tools for your everyday finances, designed to feel at home on Android.
           </p>
-          {apkUrl ? (
-            <a className="button button-primary" href={apkUrl} download>
-              Download APK <ArrowDownToLine size={15} />
-            </a>
-          ) : (
-            <button className="button button-primary" disabled type="button" aria-disabled="true">
-              Android app coming soon <ArrowUpRight size={15} />
-            </button>
-          )}
+          <a className="button button-primary" href={apkUrl} download="SpendWise-Android.apk">
+            Download for Android <ArrowDownToLine size={15} />
+          </a>
           {(version || fileSize || minimumAndroid) && (
             <p className="app-version">
               {[version && `Version ${version}`, fileSize, minimumAndroid && `Android ${minimumAndroid}+`]
@@ -93,12 +87,8 @@ export default function DownloadPage() {
             <div className="coming-soon-card">
               <span><ArrowDownToLine size={18} /></span>
               <div>
-                <strong>{apkUrl ? 'Android APK available' : 'The Android release is on its way'}</strong>
-                <p>
-                  {apkUrl
-                    ? 'Download the verified release using the button above.'
-                    : 'The download link will appear here when a real APK release is ready.'}
-                </p>
+                <strong>Android APK available</strong>
+                <p>Download the published release using the button above.</p>
               </div>
             </div>
           </div>
@@ -114,7 +104,7 @@ export default function DownloadPage() {
 
       <section className="install-section">
         <div className="section-wrap">
-          <p className="eyebrow">When your APK is ready</p>
+          <p className="eyebrow">Install in a few steps</p>
           <h2 className="display-heading">A few steps to <em>get started.</em></h2>
           <div className="install-steps">
             {installSteps.map((step, index) => (
@@ -137,8 +127,7 @@ export default function DownloadPage() {
             <details>
               <summary>Is the SpendWise APK available now?<span>+</span></summary>
               <p>
-                Not yet. The release page will be linked here once a verified APK is available.
-                No download link or version details are shown until then.
+                Yes. Download the official SpendWise Android release directly using the button above.
               </p>
             </details>
             <details>
@@ -151,8 +140,8 @@ export default function DownloadPage() {
             <details>
               <summary>How can I verify the app version and file size?<span>+</span></summary>
               <p>
-                Verified version and file size information will be displayed beside the download
-                button when the release is available.
+                Check the official SpendWise GitHub release page for the published version and
+                file size.
               </p>
             </details>
             <details>

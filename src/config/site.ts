@@ -14,7 +14,7 @@ export const siteConfig = {
     x: import.meta.env.VITE_SOCIAL_X_URL?.trim() ?? '',
   },
   app: {
-    apkUrl: import.meta.env.VITE_ANDROID_APK_URL?.trim() ?? '',
+    apkUrl: 'https://github.com/Nithish2102-stark/spend-wise_app/releases/download/v1.0.2/SpendWise-Android.apk',
     version: import.meta.env.VITE_ANDROID_APP_VERSION?.trim() ?? '',
     fileSize: import.meta.env.VITE_ANDROID_APK_FILE_SIZE?.trim() ?? '',
     minimumAndroid: import.meta.env.VITE_MINIMUM_ANDROID_VERSION?.trim() ?? '',
